@@ -169,6 +169,15 @@ Screenshots are organized into **Dashboard & AI Capabilities**, **Architecture**
     ![Chronological audit history](docs/portfolio/screenshots/audit-trail.png)
 
 ---
+## SmartOps AI Demonstration
+
+Watch the demonstration walkthrough to see SmartOps AI in action, showcasing AI-powered purchase order extraction, deterministic business rule validation, exception handling, human approval and audit traceability.
+
+**[▶ Watch SmartOps AI Demonstration](docs/demo/SmartOps-AI-Demonstration.mp4)**
+
+*The demonstration uses synthetic data and represents a proof of concept, not a production deployment.*
+
+---
 
 ## Current Limitations
 

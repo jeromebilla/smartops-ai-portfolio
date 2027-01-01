@@ -173,7 +173,11 @@ Screenshots are organized into **Dashboard & AI Capabilities**, **Architecture**
 
 Watch the demonstration walkthrough to see SmartOps AI in action, showcasing AI-powered purchase order extraction, deterministic business rule validation, exception handling, human approval and audit traceability.
 
-**[▶ Watch SmartOps AI Demonstration](docs/demo/SmartOps_Demo_Walkthrough.mp4)**
+
+
+https://github.com/user-attachments/assets/350637a0-397f-4f1a-947f-9ff5851cdd35
+
+
 
 *The demonstration uses synthetic data and represents a proof of concept, not a production deployment.*
 
